@@ -1,0 +1,17 @@
+# Переменные для шаблонов CI/CD (service-cicd-template.sh подставляет их в cicd/*.yaml и Dockerfile).
+# Формат: простой YAML, одна пара ключ: значение на строку.
+
+# Целевая директория проекта для генерации файлов: «.» — каталог, где лежит cicd-env.yml (если скрипт без аргумента).
+PATH_FOLDER: /opt/automacon/vv-customer-technology-management/analytics/dqtool
+
+# Jenkins jobs: service-jenkins-template.sh пишет в PATH_FOLDER_JENKINS/<system>/<service>/
+PATH_FOLDER_JENKINS: /opt/jenkins/configs/jenkins/jobs
+# PATH_FOLDER: .
+
+app_name: dqtool
+app_team: dwh
+service: dqtool
+system: dwh
+
+# Путь образа в Harbor без registry (сегмент после harbor/...).
+git_repo_url: vv-customer-technology-management/analytics/dqtool
